@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 72" width="1200" height="72" role="img" aria-label="Footer divider">
+  <defs>
+    <linearGradient id="foot-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="50%" stop-color="#f1f5f9"/>
+      <stop offset="100%" stop-color="#f8fafc"/>
+    </linearGradient>
+    <linearGradient id="foot-accent-l" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#0284c7"/>
+      <stop offset="50%" stop-color="#4f46e5"/>
+      <stop offset="70%" stop-color="#059669"/>
+      <stop offset="100%" stop-color="#059669" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="72" rx="14" fill="url(#foot-light)" stroke="#cbd5e1" stroke-width="1"/>
+  <rect x="120" y="69" width="960" height="3" rx="1.5" fill="url(#foot-accent-l)"/>
+  <text x="600" y="41" text-anchor="middle" fill="#475569" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="500">
+    Built with local-first discipline · Fast native binaries · Clean offline UX
+  </text>
+</svg>
