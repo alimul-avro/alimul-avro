@@ -106,7 +106,7 @@
 ---
 
 <p align="center">
-  <a href="https://github.com/alimul-avro?tab=repositories"><strong>Explore all 30 repositories →</strong></a>
+  <a href="https://github.com/alimul-avro?tab=repositories"><strong>Explore all repositories →</strong></a>
 </p>
 
 <p align="center">
