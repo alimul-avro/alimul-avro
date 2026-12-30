@@ -23,49 +23,13 @@
   <img src="https://img.shields.io/badge/Data-100%25%20Offline--First-1e293b?style=for-the-badge" alt="100% Offline-First" />
 </p>
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=rust" height="40" alt="Rust" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=cpp" height="40" alt="C++" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=cs" height="40" alt="C#" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=c" height="40" alt="C" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=flutter" height="40" alt="Flutter" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=dart" height="40" alt="Dart" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=sqlite" height="40" alt="SQLite" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=ts" height="40" alt="TypeScript" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=js" height="40" alt="JavaScript" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=html" height="40" alt="HTML" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=css" height="40" alt="CSS" />
-</div>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=rust,cpp,cs,c,flutter,dart,sqlite,ts,js,html,css" alt="Languages and Data: Rust, C++, C#, C, Flutter, Dart, SQLite, TypeScript, JavaScript, HTML, CSS" />
+</p>
 
-<br />
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=windows" height="40" alt="Windows" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=android" height="40" alt="Android" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=git" height="40" alt="Git" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=github" height="40" alt="GitHub" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=githubactions" height="40" alt="GitHub Actions" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=vscode" height="40" alt="VS Code" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=cmake" height="40" alt="CMake" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=powershell" height="40" alt="PowerShell" />
-</div>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=windows,androidstudio,git,github,githubactions,vscode,cmake,powershell" alt="Platforms and Tooling: Windows, Android Studio, Git, GitHub, GitHub Actions, VS Code, CMake, PowerShell" />
+</p>
 
 ---
 
@@ -142,7 +106,7 @@
 ---
 
 <p align="center">
-  <a href="https://github.com/alimul-avro?tab=repositories"><strong>Explore all 28+ repositories →</strong></a>
+  <a href="https://github.com/alimul-avro?tab=repositories"><strong>Explore all 30 repositories →</strong></a>
 </p>
 
 <p align="center">
