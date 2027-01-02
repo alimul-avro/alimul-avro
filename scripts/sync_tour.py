@@ -197,6 +197,17 @@ def put(text, marks, part):
     return "\n".join(lines[:at]).rstrip("\n") + f"\n\n{block}\n\n" + "\n".join(lines[at:])
 
 
+def file_names(text, repo, got):
+    """Download names and links in the hand-written part move on to the newest release's files."""
+    number = r"\d+\.\d+\.\d+"
+    for name in (a["name"] for a in got["assets"]):
+        if re.search(number, name):
+            old = number.join(re.escape(p) for p in re.split(number, name))
+            text = re.sub(rf"(?<![\w.-]){old}(?![\w-])", lambda _: name, text)
+        text = re.sub(rf"(github\.com/{OWNER}/{re.escape(repo)}/releases/download/)[^/\s]+(/{re.escape(name)})(?![\w.-])", lambda m: m[1] + got["tag_name"] + m[2], text)
+    return text
+
+
 # ---------- Banner ----------
 
 def banner(root, card, tour, shown):
@@ -249,6 +260,8 @@ def sync(repo, path):
         save_release(got, root / ".github" / "latest-release.json")
     raw = path.read_bytes().decode("utf-8")
     text = raw.replace("\r\n", "\n")
+    if got:
+        text = file_names(text, repo, got)
     about = root / FOLDER / "card.json"
     if about.exists():
         card, t = json.loads(about.read_text(encoding="utf-8")), json.loads((root / FOLDER / "tour.json").read_text(encoding="utf-8"))
