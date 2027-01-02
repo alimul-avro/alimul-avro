@@ -47,7 +47,7 @@ def whats_new(body):
             elif not any_heading and re.match(r"(download|install)", head[2], re.I):
                 break
         elif (start or not any_heading) and re.match(r"[-*]\s", line):
-            points.append(re.sub(r" by @\S+ in https?://\S+$", "", line[2:].strip()))
+            points.append(re.sub(r" by @\S+ in https?://\S+$", "", line[2:].strip()).rstrip(":"))
     return [p for p in points if p][:8]
 
 
