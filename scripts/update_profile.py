@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Rebuild README.md and the level cards from live data.
 
-The project list, pictures and tours come from the portfolio repository, and the
+The order of the projects comes from the portfolio repository, what each one says and
+shows comes from .github/website/ in its own repository, and the
 versions and downloads come from each project's latest GitHub release. If any of
 them cannot be read, the script stops before it changes a file.
 
@@ -60,6 +61,21 @@ def release(repo):
             if asset["name"].lower().endswith(end):
                 files.setdefault("Android" if end == ".apk" else "Windows", asset["browser_download_url"])
     return {"version": found["tag_name"], "date": found["published_at"], "page": found["html_url"], "files": files}
+
+
+def project(repo):
+    """A project as it describes itself in .github/website/, or None when it does not."""
+    root = f"https://raw.githubusercontent.com/{OWNER}/{repo}/HEAD/.github/website/"
+    try:
+        card = json.loads(fetch(root + "card.json"))
+        picture = fetch(root + "banner.png")
+    except urllib.error.HTTPError as error:
+        if error.code == 404:
+            return None
+        raise
+    page, got = f"{GITHUB}/{repo}", release(repo)
+    links = [["Live Site", card["links"][0][1], ""]] if card["category"] == "website" and card.get("links") else [["Download", "", ""]] if got else []
+    return {**card, "repo": repo, "tour": repo.lower(), "picture": picture, "release": got, "links": links + [["Code", page, ""]]}
 
 
 def intro(repo):
@@ -131,9 +147,6 @@ def card(number, item, action, note):
         big, small = WORDS.get(item["name"], (item["name"], "\n".join(item["tags"][:3])))
         draw.text((400, 262), big, font=fitted(draw, big, 100, 700), fill=GOLD, anchor="mm")
         draw.multiline_text((400, 366), small, font=fitted(draw, small, 46, 700), fill=LILAC, anchor="mm", align="center", spacing=12)
-    if item.get("kind") == "Design preview":
-        draw.rectangle((590, 484, 789, 530), fill=INK)
-        draw.text((690, 507), "Design preview", font=font(34), fill=WHITE, anchor="mm")
     draw.polygon([(28, 560), (28, 588), (52, 574)], fill=GOLD)
     draw.text((66, 574), action, font=font(46), fill=GOLD, anchor="lm")
     draw.text((774, 574), note, font=font(38), fill=LILAC, anchor="rm")
@@ -207,10 +220,12 @@ def main():
     if not projects or not repos:
         raise SystemExit("The project list came back empty, so nothing was changed.")
 
-    for item in projects:
-        item["release"] = release(item["repo"]) if item.get("repo") else None
-        if item.get("image"):
-            item["picture"] = fetch(f"{SOURCE}home/img/{item['image']}.webp")
+    listed = [(p if isinstance(p, str) else p.get("repo") or "") for p in projects]
+    more = [r["name"] for r in repos if r["name"].lower() not in {n.lower() for n in listed} | {s["repo"].lower() for s in config["sites"]} and not (r["fork"] or r["archived"] or r["private"])]
+    found = [project(name) if name else {**p, "release": None} for name, p in zip(listed, projects)]
+    if None in found:
+        raise SystemExit(f"{listed[found.index(None)]} has no card, so nothing was changed.")
+    projects = found + [p for p in map(project, more) if p]
     portfolio = {"name": "Portfolio", "category": "website", "tags": ["HTML", "CSS", "JavaScript"], "action": "Visit the site",
                  "description": "All my projects in one place, with guided tours, free browser tools and my CV.",
                  "picture": fetch(SOURCE + "home/img/share.png"),

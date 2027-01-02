@@ -17,11 +17,11 @@ I make offline-first apps in Flutter, fast Windows tools in Rust, C++ and C#, an
 
 | Project | Version | Released | Download |
 | --- | --- | --- | --- |
-| **AutoPad** | [<img src="https://img.shields.io/github/v/release/alimul-avro/AutoPad?label=&amp;color=7b2bcf&amp;style=flat-square" alt="Latest version" />](https://github.com/alimul-avro/AutoPad/releases/latest) | <img src="https://img.shields.io/github/release-date/alimul-avro/AutoPad?label=&amp;color=7b2bcf&amp;style=flat-square" alt="Release date" /> | [Windows](https://github.com/alimul-avro/AutoPad/releases/latest) |
 | **EDORA** | [<img src="https://img.shields.io/github/v/release/alimul-avro/EDORA?label=&amp;color=7b2bcf&amp;style=flat-square" alt="Latest version" />](https://github.com/alimul-avro/EDORA/releases/latest) | <img src="https://img.shields.io/github/release-date/alimul-avro/EDORA?label=&amp;color=7b2bcf&amp;style=flat-square" alt="Release date" /> | [Windows and Android](https://github.com/alimul-avro/EDORA/releases/latest) |
-| **ARVION** | [<img src="https://img.shields.io/github/v/release/alimul-avro/ARVION?label=&amp;color=7b2bcf&amp;style=flat-square" alt="Latest version" />](https://github.com/alimul-avro/ARVION/releases/latest) | <img src="https://img.shields.io/github/release-date/alimul-avro/ARVION?label=&amp;color=7b2bcf&amp;style=flat-square" alt="Release date" /> | [Windows and Android](https://github.com/alimul-avro/ARVION/releases/latest) |
-| **Copyleaf** | [<img src="https://img.shields.io/github/v/release/alimul-avro/Copyleaf?label=&amp;color=7b2bcf&amp;style=flat-square" alt="Latest version" />](https://github.com/alimul-avro/Copyleaf/releases/latest) | <img src="https://img.shields.io/github/release-date/alimul-avro/Copyleaf?label=&amp;color=7b2bcf&amp;style=flat-square" alt="Release date" /> | [Windows and Android](https://github.com/alimul-avro/Copyleaf/releases/latest) |
-| **Readora** | [<img src="https://img.shields.io/github/v/release/alimul-avro/Readora?label=&amp;color=7b2bcf&amp;style=flat-square" alt="Latest version" />](https://github.com/alimul-avro/Readora/releases/latest) | <img src="https://img.shields.io/github/release-date/alimul-avro/Readora?label=&amp;color=7b2bcf&amp;style=flat-square" alt="Release date" /> | [Windows and Android](https://github.com/alimul-avro/Readora/releases/latest) |
+| **PASSNEST** | [<img src="https://img.shields.io/github/v/release/alimul-avro/PASSNEST?label=&amp;color=7b2bcf&amp;style=flat-square" alt="Latest version" />](https://github.com/alimul-avro/PASSNEST/releases/latest) | <img src="https://img.shields.io/github/release-date/alimul-avro/PASSNEST?label=&amp;color=7b2bcf&amp;style=flat-square" alt="Release date" /> | [Windows and Android](https://github.com/alimul-avro/PASSNEST/releases/latest) |
+| **FarmFelo** | [<img src="https://img.shields.io/github/v/release/alimul-avro/FarmFelo?label=&amp;color=7b2bcf&amp;style=flat-square" alt="Latest version" />](https://github.com/alimul-avro/FarmFelo/releases/latest) | <img src="https://img.shields.io/github/release-date/alimul-avro/FarmFelo?label=&amp;color=7b2bcf&amp;style=flat-square" alt="Release date" /> | [Windows and Android](https://github.com/alimul-avro/FarmFelo/releases/latest) |
+| **ByteOn** | [<img src="https://img.shields.io/github/v/release/alimul-avro/ByteOn?label=&amp;color=7b2bcf&amp;style=flat-square" alt="Latest version" />](https://github.com/alimul-avro/ByteOn/releases/latest) | <img src="https://img.shields.io/github/release-date/alimul-avro/ByteOn?label=&amp;color=7b2bcf&amp;style=flat-square" alt="Release date" /> | [Windows](https://github.com/alimul-avro/ByteOn/releases/latest) |
+| **AutoPad** | [<img src="https://img.shields.io/github/v/release/alimul-avro/AutoPad?label=&amp;color=7b2bcf&amp;style=flat-square" alt="Latest version" />](https://github.com/alimul-avro/AutoPad/releases/latest) | <img src="https://img.shields.io/github/release-date/alimul-avro/AutoPad?label=&amp;color=7b2bcf&amp;style=flat-square" alt="Release date" /> | [Windows](https://github.com/alimul-avro/AutoPad/releases/latest) |
 
 ## World 1: Websites
 
@@ -67,13 +67,13 @@ Nothing to install and no account needed.
 <tr>
 <td width="50%" valign="top">
 <a href="https://alimul-avro.github.io/projects/arvion/"><img src="assets/levels/arvion.webp" width="100%" alt="Level 2-1, ARVION: take the tour" /></a>
-<p><strong>ARVION</strong><br />Runs a whole shop from one app: invoices, purchases, stock, customers, expenses and nine reports. Works offline.</p>
+<p><strong>ARVION</strong><br />Runs a whole shop on Windows and Android: invoices, purchases, stock, dues, expenses and nine reports. Works offline, and syncs your own devices over Wi-Fi, encrypted.</p>
 <p><code>Flutter</code> · <code>Dart</code> · <code>SQLite</code> · <a href="https://github.com/alimul-avro/ARVION/releases/latest"><img src="https://img.shields.io/github/v/release/alimul-avro/ARVION?label=&amp;color=7b2bcf&amp;style=flat-square" alt="Latest version" /></a></p>
 <p><a href="https://alimul-avro.github.io/projects/arvion/">Take the tour</a> · <a href="https://github.com/alimul-avro/ARVION/releases/latest">Download for Windows and Android</a> · <a href="https://github.com/alimul-avro/ARVION">Code</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://alimul-avro.github.io/projects/edora/"><img src="assets/levels/edora.webp" width="100%" alt="Level 2-2, EDORA: take the tour" /></a>
-<p><strong>EDORA</strong><br />School management for students, attendance, exams, report cards, fees and payroll. Works offline.</p>
+<p><strong>EDORA</strong><br />School management for Windows and Android: students, attendance, exams, report cards, fees and payroll. Works offline, and syncs your own devices over Wi-Fi, encrypted.</p>
 <p><code>Flutter</code> · <code>Dart</code> · <code>SQLite</code> · <a href="https://github.com/alimul-avro/EDORA/releases/latest"><img src="https://img.shields.io/github/v/release/alimul-avro/EDORA?label=&amp;color=7b2bcf&amp;style=flat-square" alt="Latest version" /></a></p>
 <p><a href="https://alimul-avro.github.io/projects/edora/">Take the tour</a> · <a href="https://github.com/alimul-avro/EDORA/releases/latest">Download for Windows and Android</a> · <a href="https://github.com/alimul-avro/EDORA">Code</a></p>
 </td>
@@ -81,21 +81,21 @@ Nothing to install and no account needed.
 <tr>
 <td width="50%" valign="top">
 <a href="https://alimul-avro.github.io/projects/farmfelo/"><img src="assets/levels/farmfelo.webp" width="100%" alt="Level 2-3, FarmFelo: take the tour" /></a>
-<p><strong>FarmFelo</strong><br />Farm, livestock and poultry records with vaccines, a vet desk and a cashbook, encrypted on the device.</p>
+<p><strong>FarmFelo</strong><br />Farm, livestock and poultry records for Windows and Android, with vaccines, a vet desk and a cashbook. Encrypted, and in step on your own devices over Wi-Fi.</p>
 <p><code>Flutter</code> · <code>Dart</code> · <code>SQLite</code> · <a href="https://github.com/alimul-avro/FarmFelo/releases/latest"><img src="https://img.shields.io/github/v/release/alimul-avro/FarmFelo?label=&amp;color=7b2bcf&amp;style=flat-square" alt="Latest version" /></a></p>
-<p><a href="https://alimul-avro.github.io/projects/farmfelo/">Take the tour</a> · <a href="https://github.com/alimul-avro/FarmFelo/releases/latest">Download for Windows</a> · <a href="https://github.com/alimul-avro/FarmFelo">Code</a></p>
+<p><a href="https://alimul-avro.github.io/projects/farmfelo/">Take the tour</a> · <a href="https://github.com/alimul-avro/FarmFelo/releases/latest">Download for Windows and Android</a> · <a href="https://github.com/alimul-avro/FarmFelo">Code</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://alimul-avro.github.io/projects/passnest/"><img src="assets/levels/passnest.webp" width="100%" alt="Level 2-4, PASSNEST: take the tour" /></a>
-<p><strong>PASSNEST</strong><br />A password vault that stays on your own device, with no account and no cloud. A browser extension fills in logins.</p>
-<p><code>Flutter</code> · <code>AES-256</code> · <code>Argon2id</code> · <a href="https://github.com/alimul-avro/PASSNEST/releases/latest"><img src="https://img.shields.io/github/v/release/alimul-avro/PASSNEST?label=&amp;color=7b2bcf&amp;style=flat-square" alt="Latest version" /></a></p>
-<p><a href="https://alimul-avro.github.io/projects/passnest/">Take the tour</a> · <a href="https://github.com/alimul-avro/PASSNEST/releases/latest">Download for Windows</a> · <a href="https://github.com/alimul-avro/PASSNEST">Code</a></p>
+<p><strong>PASSNEST</strong><br />A password manager for Windows and Android that opens KeePass databases and syncs between your own devices. No account, no cloud.</p>
+<p><code>Flutter</code> · <code>KDBX</code> · <code>AES-256</code> · <a href="https://github.com/alimul-avro/PASSNEST/releases/latest"><img src="https://img.shields.io/github/v/release/alimul-avro/PASSNEST?label=&amp;color=7b2bcf&amp;style=flat-square" alt="Latest version" /></a></p>
+<p><a href="https://alimul-avro.github.io/projects/passnest/">Take the tour</a> · <a href="https://github.com/alimul-avro/PASSNEST/releases/latest">Download for Windows and Android</a> · <a href="https://github.com/alimul-avro/PASSNEST">Code</a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://alimul-avro.github.io/projects/spendly/"><img src="assets/levels/spendly.webp" width="100%" alt="Level 2-5, Spendly: take the tour" /></a>
-<p><strong>Spendly</strong><br />Personal finance with accounts, budgets, savings goals and PDF reports. Taka first, and fully offline.</p>
+<p><strong>Spendly</strong><br />Personal finance for Windows and Android: accounts, budgets, savings goals and PDF reports. Taka first, private, and in step on your own devices over Wi-Fi.</p>
 <p><code>Flutter</code> · <code>Dart</code> · <code>SQLite</code> · <a href="https://github.com/alimul-avro/Spendly/releases/latest"><img src="https://img.shields.io/github/v/release/alimul-avro/Spendly?label=&amp;color=7b2bcf&amp;style=flat-square" alt="Latest version" /></a></p>
 <p><a href="https://alimul-avro.github.io/projects/spendly/">Take the tour</a> · <a href="https://github.com/alimul-avro/Spendly/releases/latest">Download for Windows and Android</a> · <a href="https://github.com/alimul-avro/Spendly">Code</a></p>
 </td>

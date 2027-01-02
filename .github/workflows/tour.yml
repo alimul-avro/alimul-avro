@@ -21,7 +21,9 @@ jobs:
           repository: alimul-avro/alimul-avro
           path: .tour-tool
           persist-credentials: false
-      - name: Update what is new and the guided tour
+      - name: Get what draws the banner
+        run: pip install --quiet --break-system-packages pillow==12.0.0 || echo "::notice::No Pillow now, so the next run draws the banner"
+      - name: Update the README, its banner and the release file
         run: python3 .tour-tool/scripts/sync_tour.py "$GITHUB_REPOSITORY" README.md
         env:
           GITHUB_TOKEN: ${{ github.token }}
@@ -31,5 +33,6 @@ jobs:
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Update what is new and the guided tour"
-          git push
+          git commit -m "Update the README from the project's card, tour and release"
+          # Something else may have been pushed meanwhile. The next run tries again if that gets in the way
+          git pull --quiet --rebase && git push || echo "::notice::Not saved this time, so the next run tries again"
