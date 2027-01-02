@@ -51,20 +51,32 @@ def whats_new(body):
     return [p for p in points if p][:8]
 
 
-def news(repo):
-    """What is new in the latest release, or nothing when it has no notes."""
+def latest(repo):
+    """The latest published release, or None."""
     request = urllib.request.Request(f"https://api.github.com/repos/alimul-avro/{repo}/releases/latest")
     if os.environ.get("GITHUB_TOKEN"):
         request.add_header("Authorization", "Bearer " + os.environ["GITHUB_TOKEN"])
     try:
         with urllib.request.urlopen(request, timeout=30) as answer:
-            got = json.loads(answer.read().decode("utf-8"))
+            return json.loads(answer.read().decode("utf-8"))
     except urllib.error.HTTPError as error:
         if error.code == 404:
-            return ""
+            return None
         raise
-    points = "\n".join(f"- {p}" for p in whats_new(got["body"]))
+
+
+def news(got):
+    points = "\n".join(f"- {p}" for p in whats_new(got["body"])) if got else ""
     return f"## What's new in {got['tag_name']}\n\n{points}\n\n[Full release notes]({got['html_url']})\n\n" if points else ""
+
+
+def save_release(got, path):
+    """The release as a small file. The website reads it to show a new version within minutes."""
+    plain = [re.sub(r"\*\*|`", "", re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", p)) for p in whats_new(got["body"])]
+    data = {"tag": got["tag_name"], "day": got["published_at"], "notes": plain,
+            "files": [{"name": a["name"], "url": a["browser_download_url"], "size": a["size"]} for a in got["assets"]]}
+    path.parent.mkdir(exist_ok=True)
+    path.write_bytes((json.dumps(data, ensure_ascii=False, indent=1) + "\n").encode("utf-8"))
 
 
 def table(cells):
@@ -118,7 +130,10 @@ def main():
     else:
         print(f"{repo} has no tour on the website yet, so nothing was changed.")
         return
-    part = news(repo) + part
+    got = latest(repo)
+    if got:
+        save_release(got, path.parent / ".github" / "latest-release.json")
+    part = news(got) + part
     raw = path.read_bytes().decode("utf-8")
     text = raw.replace("\r\n", "\n")
     block = f"{START}\n{part}\n{END}"
