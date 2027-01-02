@@ -110,21 +110,21 @@ def label(text):
 
 
 def header(card, tour, repo, got):
-    name, slug, dark, light = card["name"], repo.lower(), card["colors"][1].lstrip("#"), card["colors"][0].lstrip("#")
+    # The grey can be read on both the light and the dark GitHub
+    name, slug, grey, light = card["name"], repo.lower(), "57606a", card["colors"][0].lstrip("#")
     page, newest = f"{SITE}/projects/{slug}/", f"https://github.com/{OWNER}/{repo}/releases/latest"
     picture = f' <img src="{esc(card["logo"])}" height="44" align="top" alt="">' if card.get("logo") else ""
     marks = []
     if got:
         marks.append(f'<a href="{newest}"><img src="https://img.shields.io/github/v/release/{OWNER}/{repo}?style=flat-square&label=version&color={light}" alt="Latest version"></a>')
-    marks += [f'<img src="https://img.shields.io/badge/{label(t)}-{dark}?style=flat-square" alt="{esc(t)}">' for t in [*systems(got), *(x for x in card["tags"] if x not in systems(got))]]
+    marks += [f'<img src="https://img.shields.io/badge/{label(t)}-{grey}?style=flat-square" alt="{esc(t)}">' for t in [*systems(got), *(x for x in card["tags"] if x not in systems(got))]]
 
-    def button(text, url, colour, logo=""):
-        return f'<a href="{esc(url)}"><img src="https://img.shields.io/badge/{label(text)}-{colour}?style=for-the-badge{logo}" alt="{esc(text)}"></a>'
+    def button(text, url, colour):
+        return f'<a href="{esc(url)}"><img src="https://img.shields.io/badge/{label(text)}-{colour}?style=for-the-badge" alt="{esc(text)}"></a>'
 
-    looks = {"Windows": "&logo=windows11&logoColor=white", "Android": "&logo=android&logoColor=white"}
     buttons = [button("Take the tour", page, light)]
-    buttons += [button(f"Download for {s}", newest, dark, looks[s]) for s in systems(got)]
-    buttons += [button(text, url, dark) for text, url in card.get("links", [])]
+    buttons += [button(f"Download for {s}", newest, light) for s in systems(got)]
+    buttons += [button(text, url, grey) for text, url in card.get("links", [])]
     facts = " &nbsp;·&nbsp; ".join(f"<b>{esc(a)}</b> {esc(b)}" for a, b in tour.get("facts", []))
     return "\n\n".join([
         f'<p align="center"><a href="{page}"><img src="{FOLDER}banner.png" width="100%" alt="{esc(name)}: {esc(card["tagline"])}"></a></p>',
