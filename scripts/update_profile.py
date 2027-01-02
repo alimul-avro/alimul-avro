@@ -8,7 +8,6 @@ them cannot be read, the script stops before it changes a file.
 Usage: pip install pillow && python scripts/update_profile.py
 Edit README.template.md, not README.md.
 """
-import datetime
 import html
 import io
 import json
@@ -158,6 +157,16 @@ def link(label, url):
     return f'<a href="{esc(url)}">{esc(label)}</a>'
 
 
+def badge(repo, kind="v/release"):
+    """A small live label, so the README shows a new version before this script runs again."""
+    alt = "Latest version" if kind == "v/release" else "Release date"
+    return f'<img src="https://img.shields.io/github/{kind}/{OWNER}/{repo}?label=&amp;color=7b2bcf&amp;style=flat-square" alt="{alt}" />'
+
+
+def newest(repo):
+    return f"{GITHUB}/{repo}/releases/latest"
+
+
 def level(number, item):
     got = item.get("release")
     links = []
@@ -167,13 +176,13 @@ def level(number, item):
         if label != "Download":
             links.append((label, url))
         elif got:
-            links += [(f"Download for {system}", url) for system, url in got["files"].items()] or [("Download", got["page"])]
+            links.append((" ".join(["Download", *(["for " + " and ".join(sorted(got["files"], reverse=True))] if got["files"] else [])]), newest(item["repo"])))
     action = "Take the tour" if item.get("tour") else item.get("action", "See the changes")
     note = "Live website" if item["category"] == "website" else " + ".join(sorted(got["files"], reverse=True)) if got and got["files"] else "Open source"
     picture = card(number, item, action, note)
     facts = " · ".join(f"<code>{esc(t)}</code>" for t in item["tags"])
     if got:
-        facts += f' · {link(got["version"], got["page"])}'
+        facts += f' · <a href="{newest(item["repo"])}">{badge(item["repo"])}</a>'
     alt = f"Level {number}, {item['name']}: {action.lower()}"
     return f"""<td width="50%" valign="top">
 <a href="{esc(links[0][1])}"><img src="{picture}" width="100%" alt="{esc(alt)}" /></a>
@@ -189,11 +198,6 @@ def world(number, items):
         cells.append('<td width="50%"></td>')
     rows = "\n".join("<tr>\n" + "\n".join(cells[i:i + 2]) + "\n</tr>" for i in range(0, len(cells), 2))
     return f"<table>\n{rows}\n</table>"
-
-
-def day(text):
-    date = datetime.date.fromisoformat(text[:10])
-    return f"{date.day} {date:%b %Y}"
 
 
 def main():
@@ -215,21 +219,21 @@ def main():
     # Public repositories that the portfolio does not list yet
     known = {r.lower() for r in config.get("featured_repos", [])} | {s["repo"].lower() for s in config["sites"]}
     known |= {(p.get("repo") or "").lower() for p in projects} | {OWNER, f"{OWNER}.github.io"}
-    fresh, released = [], [(p["name"], p["release"]) for p in projects if p["release"]]
+    fresh, released = [], [(p["name"], p["repo"], p["release"]) for p in projects if p["release"]]
     for repo in repos:
         if repo["name"].lower() in known or repo["fork"] or repo["archived"] or repo["private"]:
             continue
         got = release(repo["name"])
         if got:
-            released.append((repo["name"], got))
+            released.append((repo["name"], repo["name"], got))
         # One without a description appears once it has a release
         if repo["description"] or got:
             fresh.append({**repo, "description": repo["description"] or intro(repo["name"]) or "A new project."})
-    released.sort(key=lambda one: one[1]["date"], reverse=True)
-    latest = ["| Released | Project | Version | Download |", "| --- | --- | --- | --- |"]
-    for name, got in released[:5]:
-        files = " · ".join(f"[{system}]({url})" for system, url in got["files"].items()) or f"[Release page]({got['page']})"
-        latest.append(f"| {day(got['date'])} | **{name}** | [`{got['version']}`]({got['page']}) | {files} |")
+    released.sort(key=lambda one: one[2]["date"], reverse=True)
+    latest = ["| Project | Version | Released | Download |", "| --- | --- | --- | --- |"]
+    for name, repo, got in released[:5]:
+        systems = " and ".join(sorted(got["files"], reverse=True)) or "Release page"
+        latest.append(f"| **{name}** | [{badge(repo)}]({newest(repo)}) | {badge(repo, 'release-date')} | [{systems}]({newest(repo)}) |")
 
     new = ""
     if fresh:
