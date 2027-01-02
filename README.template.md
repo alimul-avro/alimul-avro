@@ -11,7 +11,7 @@
 
 I make offline-first apps in Flutter, fast Windows tools in Rust, C++ and C#, and free websites. Most of my apps work in both English and বাংলা, and keep your data on your own device.
 
-**Pick a level below.** Each picture opens a guided tour with screenshots and how the project works.
+**Pick a level below.** Most pictures open a guided tour with screenshots and how the project works.
 
 ## Latest releases
 

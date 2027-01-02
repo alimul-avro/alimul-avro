@@ -6,7 +6,7 @@ on:
     - cron: "41 * * * *"
   workflow_dispatch:
   push:
-    branches: [main, feat/game-profile]
+    branches: [main]
 
 permissions:
   contents: write
