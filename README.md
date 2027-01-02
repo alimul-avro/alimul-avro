@@ -152,7 +152,7 @@ Nothing to install and no account needed.
 <td width="50%" valign="top">
 <a href="https://alimul-avro.github.io/projects/winrust-ftp/"><img src="assets/levels/winrust-ftp.webp" width="100%" alt="Level 3-5, WinRust-FTP: take the tour" /></a>
 <p><strong>WinRust-FTP</strong><br />Opens any folder as an address in Windows Explorer, so you can copy, paste and rename files between computers.</p>
-<p><code>Rust</code> · <code>FTP</code> · <code>No dependencies</code></p>
+<p><code>Windows</code> · <code>Rust</code> · <code>FTP</code> · <code>No dependencies</code></p>
 <p><a href="https://alimul-avro.github.io/projects/winrust-ftp/">Take the tour</a> · <a href="https://github.com/alimul-avro/WinRust-FTP">Code</a></p>
 </td>
 <td width="50%" valign="top">
