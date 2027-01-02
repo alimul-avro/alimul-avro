@@ -46,6 +46,11 @@ def fetch(url):
         return answer.read()
 
 
+def head(repo):
+    """The newest commit, because files read by branch name can be five minutes old."""
+    return json.loads(fetch(f"https://api.github.com/repos/{OWNER}/{repo}/commits/HEAD"))["sha"]
+
+
 def release(repo):
     """The latest published release, or None when the project has none."""
     try:
@@ -65,7 +70,7 @@ def release(repo):
 
 def project(repo):
     """A project as it describes itself in .github/website/, or None when it does not."""
-    root = f"https://raw.githubusercontent.com/{OWNER}/{repo}/HEAD/.github/website/"
+    root = f"https://raw.githubusercontent.com/{OWNER}/{repo}/{head(repo)}/.github/website/"
     try:
         card = json.loads(fetch(root + "card.json"))
         picture = fetch(root + "banner.png")

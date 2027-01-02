@@ -1,12 +1,13 @@
 name: Update profile
 
-# Every 15 minutes: reads the latest releases and projects, then rewrites README.md if anything changed.
+# After every rebuild of the website, which deletes a "rebuild-" tag here, and on a timer: reads the latest releases and projects, then rewrites README.md if anything changed.
 on:
   schedule:
     - cron: "4,19,34,49 * * * *"
   workflow_dispatch:
   push:
     branches: [main]
+  delete:
 
 permissions:
   contents: write
@@ -16,6 +17,7 @@ concurrency:
 
 jobs:
   update:
+    if: github.event_name != 'delete' || startsWith(github.event.ref, 'rebuild-')
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:

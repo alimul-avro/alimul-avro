@@ -1,8 +1,12 @@
 name: Sync README
 
 # Shared by every project repository. Each one has a small workflow that calls this one.
+# After that it asks the website to rebuild, and the website asks the profile page.
 on:
   workflow_call:
+    secrets:
+      REBUILD_KEY:
+        required: false
 
 permissions:
   contents: write
@@ -36,3 +40,12 @@ jobs:
           git commit -m "Update the README from the project's card, tour and release"
           # Something else may have been pushed meanwhile. The next run tries again if that gets in the way
           git pull --quiet --rebase && git push || echo "::notice::Not saved this time, so the next run tries again"
+
+  website:
+    needs: sync
+    if: github.event_name != 'schedule'
+    uses: alimul-avro/alimul-avro/.github/workflows/rebuild.yml@main
+    with:
+      repo: alimul-avro.github.io
+    secrets:
+      KEY: ${{ secrets.REBUILD_KEY }}

@@ -1,0 +1,40 @@
+name: Ask for a rebuild
+
+# Starts the workflows of another repository that listen to "delete": it makes a tag there and deletes it again.
+# The key is a deploy key that works for that one repository only. Without a key, nothing happens.
+on:
+  workflow_call:
+    inputs:
+      repo:
+        required: true
+        type: string
+    secrets:
+      KEY:
+        required: false
+
+permissions: {}
+
+jobs:
+  ask:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Make a tag and delete it
+        env:
+          KEY: ${{ secrets.KEY }}
+          REPO: ${{ inputs.repo }}
+          TAG: rebuild-${{ github.repository_id }}-${{ github.run_id }}-${{ github.run_attempt }}
+        run: |
+          if [ -z "$KEY" ]; then echo "::notice::No key here, so $REPO follows at its next daily run"; exit 0; fi
+          cd "$RUNNER_TEMP"
+          (umask 077; printf '%s\n' "$KEY" > key)
+          trap 'rm -f "$RUNNER_TEMP/key"' EXIT
+          echo "github.com ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOMqqnkVzrm0SdG6UOoqKLsabgH5C9okWi0dh2l9GKJl" > hosts
+          export GIT_SSH_COMMAND="ssh -i $RUNNER_TEMP/key -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes -o UserKnownHostsFile=$RUNNER_TEMP/hosts"
+          ask() {
+            rm -rf there
+            git clone --quiet --bare --depth 1 --filter=blob:none "git@github.com:alimul-avro/$REPO.git" there &&
+            git -C there push --quiet origin "HEAD:refs/tags/$TAG" && git -C there push --quiet origin ":refs/tags/$TAG"
+          }
+          # A rebuild that cannot be asked for is no reason to fail: the daily run does it later
+          ask || { sleep 10; TAG="$TAG-b"; ask; } || echo "::notice::$REPO could not be asked, so it follows at its next daily run"
