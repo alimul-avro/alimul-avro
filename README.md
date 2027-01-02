@@ -15,13 +15,13 @@ I make offline-first apps in Flutter, fast Windows tools in Rust, C++ and C#, an
 
 ## Latest releases
 
-| Released | Project | Version | Download |
+| Project | Version | Released | Download |
 | --- | --- | --- | --- |
-| 2 Jan 2027 | **Readora** | [`v1.3.0`](https://github.com/alimul-avro/Readora/releases/tag/v1.3.0) | [Windows](https://github.com/alimul-avro/Readora/releases/download/v1.3.0/Readora-v1.3.0-win64-portable.zip) · [Android](https://github.com/alimul-avro/Readora/releases/download/v1.3.0/Readora-v1.3.0-android.apk) |
-| 1 Jan 2027 | **Spendly** | [`v1.2.0`](https://github.com/alimul-avro/Spendly/releases/tag/v1.2.0) | [Windows](https://github.com/alimul-avro/Spendly/releases/download/v1.2.0/Spendly-v1.2.0-win64-portable.zip) · [Android](https://github.com/alimul-avro/Spendly/releases/download/v1.2.0/Spendly-v1.2.0-android.apk) |
-| 1 Jan 2027 | **Copyleaf** | [`v0.3.0`](https://github.com/alimul-avro/Copyleaf/releases/tag/v0.3.0) | [Windows](https://github.com/alimul-avro/Copyleaf/releases/download/v0.3.0/Copyleaf-0.3.0-Windows.zip) · [Android](https://github.com/alimul-avro/Copyleaf/releases/download/v0.3.0/Copyleaf-0.3.0-Android.apk) |
-| 31 Dec 2026 | **ByteOn-WinRust** | [`v2.4.2`](https://github.com/alimul-avro/ByteOn-WinRust/releases/tag/v2.4.2) | [Windows](https://github.com/alimul-avro/ByteOn-WinRust/releases/download/v2.4.2/ByteOn-WinRust-v2.4.2-win-x64.zip) |
-| 27 Dec 2026 | **ByteOn** | [`v1.5.0`](https://github.com/alimul-avro/ByteOn/releases/tag/v1.5.0) | [Windows](https://github.com/alimul-avro/ByteOn/releases/download/v1.5.0/ByteOn-1.5.0-win64-setup.exe) |
+| **EDORA** | [<img src="https://img.shields.io/github/v/release/alimul-avro/EDORA?label=&amp;color=7b2bcf&amp;style=flat-square" alt="Latest version" />](https://github.com/alimul-avro/EDORA/releases/latest) | <img src="https://img.shields.io/github/release-date/alimul-avro/EDORA?label=&amp;color=7b2bcf&amp;style=flat-square" alt="Release date" /> | [Windows and Android](https://github.com/alimul-avro/EDORA/releases/latest) |
+| **ARVION** | [<img src="https://img.shields.io/github/v/release/alimul-avro/ARVION?label=&amp;color=7b2bcf&amp;style=flat-square" alt="Latest version" />](https://github.com/alimul-avro/ARVION/releases/latest) | <img src="https://img.shields.io/github/release-date/alimul-avro/ARVION?label=&amp;color=7b2bcf&amp;style=flat-square" alt="Release date" /> | [Windows and Android](https://github.com/alimul-avro/ARVION/releases/latest) |
+| **Copyleaf** | [<img src="https://img.shields.io/github/v/release/alimul-avro/Copyleaf?label=&amp;color=7b2bcf&amp;style=flat-square" alt="Latest version" />](https://github.com/alimul-avro/Copyleaf/releases/latest) | <img src="https://img.shields.io/github/release-date/alimul-avro/Copyleaf?label=&amp;color=7b2bcf&amp;style=flat-square" alt="Release date" /> | [Windows and Android](https://github.com/alimul-avro/Copyleaf/releases/latest) |
+| **Readora** | [<img src="https://img.shields.io/github/v/release/alimul-avro/Readora?label=&amp;color=7b2bcf&amp;style=flat-square" alt="Latest version" />](https://github.com/alimul-avro/Readora/releases/latest) | <img src="https://img.shields.io/github/release-date/alimul-avro/Readora?label=&amp;color=7b2bcf&amp;style=flat-square" alt="Release date" /> | [Windows and Android](https://github.com/alimul-avro/Readora/releases/latest) |
+| **Spendly** | [<img src="https://img.shields.io/github/v/release/alimul-avro/Spendly?label=&amp;color=7b2bcf&amp;style=flat-square" alt="Latest version" />](https://github.com/alimul-avro/Spendly/releases/latest) | <img src="https://img.shields.io/github/release-date/alimul-avro/Spendly?label=&amp;color=7b2bcf&amp;style=flat-square" alt="Release date" /> | [Windows and Android](https://github.com/alimul-avro/Spendly/releases/latest) |
 
 ## World 1: Websites
 
@@ -68,50 +68,50 @@ Nothing to install and no account needed.
 <td width="50%" valign="top">
 <a href="https://alimul-avro.github.io/projects/arvion/"><img src="assets/levels/arvion.webp" width="100%" alt="Level 2-1, ARVION: take the tour" /></a>
 <p><strong>ARVION</strong><br />Runs a whole shop from one app: invoices, purchases, stock, customers, expenses and nine reports. Works offline.</p>
-<p><code>Flutter</code> · <code>Dart</code> · <code>SQLite</code> · <a href="https://github.com/alimul-avro/ARVION/releases/tag/v1.0.1">v1.0.1</a></p>
-<p><a href="https://alimul-avro.github.io/projects/arvion/">Take the tour</a> · <a href="https://github.com/alimul-avro/ARVION/releases/download/v1.0.1/ARVION-v1.0.1-win64-portable.zip">Download for Windows</a> · <a href="https://github.com/alimul-avro/ARVION">Code</a></p>
+<p><code>Flutter</code> · <code>Dart</code> · <code>SQLite</code> · <a href="https://github.com/alimul-avro/ARVION/releases/latest"><img src="https://img.shields.io/github/v/release/alimul-avro/ARVION?label=&amp;color=7b2bcf&amp;style=flat-square" alt="Latest version" /></a></p>
+<p><a href="https://alimul-avro.github.io/projects/arvion/">Take the tour</a> · <a href="https://github.com/alimul-avro/ARVION/releases/latest">Download for Windows and Android</a> · <a href="https://github.com/alimul-avro/ARVION">Code</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://alimul-avro.github.io/projects/edora/"><img src="assets/levels/edora.webp" width="100%" alt="Level 2-2, EDORA: take the tour" /></a>
 <p><strong>EDORA</strong><br />School management for students, attendance, exams, report cards, fees and payroll. Works offline.</p>
-<p><code>Flutter</code> · <code>Dart</code> · <code>SQLite</code> · <a href="https://github.com/alimul-avro/EDORA/releases/tag/v1.0.1">v1.0.1</a></p>
-<p><a href="https://alimul-avro.github.io/projects/edora/">Take the tour</a> · <a href="https://github.com/alimul-avro/EDORA/releases/download/v1.0.1/EDORA-v1.0.1-win64-portable.zip">Download for Windows</a> · <a href="https://github.com/alimul-avro/EDORA">Code</a></p>
+<p><code>Flutter</code> · <code>Dart</code> · <code>SQLite</code> · <a href="https://github.com/alimul-avro/EDORA/releases/latest"><img src="https://img.shields.io/github/v/release/alimul-avro/EDORA?label=&amp;color=7b2bcf&amp;style=flat-square" alt="Latest version" /></a></p>
+<p><a href="https://alimul-avro.github.io/projects/edora/">Take the tour</a> · <a href="https://github.com/alimul-avro/EDORA/releases/latest">Download for Windows and Android</a> · <a href="https://github.com/alimul-avro/EDORA">Code</a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://alimul-avro.github.io/projects/farmfelo/"><img src="assets/levels/farmfelo.webp" width="100%" alt="Level 2-3, FarmFelo: take the tour" /></a>
 <p><strong>FarmFelo</strong><br />Farm, livestock and poultry records with vaccines, a vet desk and a cashbook, encrypted on the device.</p>
-<p><code>Flutter</code> · <code>Dart</code> · <code>SQLite</code> · <a href="https://github.com/alimul-avro/FarmFelo/releases/tag/v1.0.1">v1.0.1</a></p>
-<p><a href="https://alimul-avro.github.io/projects/farmfelo/">Take the tour</a> · <a href="https://github.com/alimul-avro/FarmFelo/releases/download/v1.0.1/FarmFelo-v1.0.1-win64-portable.zip">Download for Windows</a> · <a href="https://github.com/alimul-avro/FarmFelo">Code</a></p>
+<p><code>Flutter</code> · <code>Dart</code> · <code>SQLite</code> · <a href="https://github.com/alimul-avro/FarmFelo/releases/latest"><img src="https://img.shields.io/github/v/release/alimul-avro/FarmFelo?label=&amp;color=7b2bcf&amp;style=flat-square" alt="Latest version" /></a></p>
+<p><a href="https://alimul-avro.github.io/projects/farmfelo/">Take the tour</a> · <a href="https://github.com/alimul-avro/FarmFelo/releases/latest">Download for Windows</a> · <a href="https://github.com/alimul-avro/FarmFelo">Code</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://alimul-avro.github.io/projects/passnest/"><img src="assets/levels/passnest.webp" width="100%" alt="Level 2-4, PASSNEST: take the tour" /></a>
 <p><strong>PASSNEST</strong><br />A password vault that stays on your own device, with no account and no cloud. A browser extension fills in logins.</p>
-<p><code>Flutter</code> · <code>AES-256</code> · <code>Argon2id</code> · <a href="https://github.com/alimul-avro/PASSNEST/releases/tag/v1.0.1">v1.0.1</a></p>
-<p><a href="https://alimul-avro.github.io/projects/passnest/">Take the tour</a> · <a href="https://github.com/alimul-avro/PASSNEST/releases/download/v1.0.1/PASSNEST-v1.0.1-win64-portable.zip">Download for Windows</a> · <a href="https://github.com/alimul-avro/PASSNEST">Code</a></p>
+<p><code>Flutter</code> · <code>AES-256</code> · <code>Argon2id</code> · <a href="https://github.com/alimul-avro/PASSNEST/releases/latest"><img src="https://img.shields.io/github/v/release/alimul-avro/PASSNEST?label=&amp;color=7b2bcf&amp;style=flat-square" alt="Latest version" /></a></p>
+<p><a href="https://alimul-avro.github.io/projects/passnest/">Take the tour</a> · <a href="https://github.com/alimul-avro/PASSNEST/releases/latest">Download for Windows</a> · <a href="https://github.com/alimul-avro/PASSNEST">Code</a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://alimul-avro.github.io/projects/spendly/"><img src="assets/levels/spendly.webp" width="100%" alt="Level 2-5, Spendly: take the tour" /></a>
 <p><strong>Spendly</strong><br />Personal finance with accounts, budgets, savings goals and PDF reports. Taka first, and fully offline.</p>
-<p><code>Flutter</code> · <code>Dart</code> · <code>SQLite</code> · <a href="https://github.com/alimul-avro/Spendly/releases/tag/v1.2.0">v1.2.0</a></p>
-<p><a href="https://alimul-avro.github.io/projects/spendly/">Take the tour</a> · <a href="https://github.com/alimul-avro/Spendly/releases/download/v1.2.0/Spendly-v1.2.0-win64-portable.zip">Download for Windows</a> · <a href="https://github.com/alimul-avro/Spendly/releases/download/v1.2.0/Spendly-v1.2.0-android.apk">Download for Android</a> · <a href="https://github.com/alimul-avro/Spendly">Code</a></p>
+<p><code>Flutter</code> · <code>Dart</code> · <code>SQLite</code> · <a href="https://github.com/alimul-avro/Spendly/releases/latest"><img src="https://img.shields.io/github/v/release/alimul-avro/Spendly?label=&amp;color=7b2bcf&amp;style=flat-square" alt="Latest version" /></a></p>
+<p><a href="https://alimul-avro.github.io/projects/spendly/">Take the tour</a> · <a href="https://github.com/alimul-avro/Spendly/releases/latest">Download for Windows and Android</a> · <a href="https://github.com/alimul-avro/Spendly">Code</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://alimul-avro.github.io/projects/readora/"><img src="assets/levels/readora.webp" width="100%" alt="Level 2-6, Readora: take the tour" /></a>
 <p><strong>Readora</strong><br />A fast, private PDF and book reader for Windows and Android. It opens PDFs over 1 GB and saves your bookmarks and highlights inside the PDF.</p>
-<p><code>Flutter</code> · <code>Windows</code> · <code>Android</code> · <a href="https://github.com/alimul-avro/Readora/releases/tag/v1.3.0">v1.3.0</a></p>
-<p><a href="https://alimul-avro.github.io/projects/readora/">Take the tour</a> · <a href="https://github.com/alimul-avro/Readora/releases/download/v1.3.0/Readora-v1.3.0-win64-portable.zip">Download for Windows</a> · <a href="https://github.com/alimul-avro/Readora/releases/download/v1.3.0/Readora-v1.3.0-android.apk">Download for Android</a> · <a href="https://github.com/alimul-avro/Readora">Code</a></p>
+<p><code>Flutter</code> · <code>Windows</code> · <code>Android</code> · <a href="https://github.com/alimul-avro/Readora/releases/latest"><img src="https://img.shields.io/github/v/release/alimul-avro/Readora?label=&amp;color=7b2bcf&amp;style=flat-square" alt="Latest version" /></a></p>
+<p><a href="https://alimul-avro.github.io/projects/readora/">Take the tour</a> · <a href="https://github.com/alimul-avro/Readora/releases/latest">Download for Windows and Android</a> · <a href="https://github.com/alimul-avro/Readora">Code</a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://alimul-avro.github.io/projects/copyleaf/"><img src="assets/levels/copyleaf.webp" width="100%" alt="Level 2-7, Copyleaf: take the tour" /></a>
 <p><strong>Copyleaf</strong><br />A clipboard manager for Windows and Android that keeps what you copy, with a paste menu, screen capture, live translation on Windows and real-time sync over your own Wi-Fi.</p>
-<p><code>Flutter</code> · <code>Windows</code> · <code>Android</code> · <code>Open source</code> · <a href="https://github.com/alimul-avro/Copyleaf/releases/tag/v0.3.0">v0.3.0</a></p>
-<p><a href="https://alimul-avro.github.io/projects/copyleaf/">Take the tour</a> · <a href="https://github.com/alimul-avro/Copyleaf/releases/download/v0.3.0/Copyleaf-0.3.0-Windows.zip">Download for Windows</a> · <a href="https://github.com/alimul-avro/Copyleaf/releases/download/v0.3.0/Copyleaf-0.3.0-Android.apk">Download for Android</a> · <a href="https://github.com/alimul-avro/Copyleaf">Code</a></p>
+<p><code>Flutter</code> · <code>Windows</code> · <code>Android</code> · <code>Open source</code> · <a href="https://github.com/alimul-avro/Copyleaf/releases/latest"><img src="https://img.shields.io/github/v/release/alimul-avro/Copyleaf?label=&amp;color=7b2bcf&amp;style=flat-square" alt="Latest version" /></a></p>
+<p><a href="https://alimul-avro.github.io/projects/copyleaf/">Take the tour</a> · <a href="https://github.com/alimul-avro/Copyleaf/releases/latest">Download for Windows and Android</a> · <a href="https://github.com/alimul-avro/Copyleaf">Code</a></p>
 </td>
 <td width="50%"></td>
 </tr>
@@ -124,28 +124,28 @@ Nothing to install and no account needed.
 <td width="50%" valign="top">
 <a href="https://alimul-avro.github.io/projects/byteon/"><img src="assets/levels/byteon.webp" width="100%" alt="Level 3-1, ByteOn: take the tour" /></a>
 <p><strong>ByteOn</strong><br />Live CPU, memory, GPU, network and power readings on the Windows taskbar, plus a grouped task manager.</p>
-<p><code>C++20</code> · <code>Direct2D</code> · <code>Win32</code> · <a href="https://github.com/alimul-avro/ByteOn/releases/tag/v1.5.0">v1.5.0</a></p>
-<p><a href="https://alimul-avro.github.io/projects/byteon/">Take the tour</a> · <a href="https://github.com/alimul-avro/ByteOn/releases/download/v1.5.0/ByteOn-1.5.0-win64-setup.exe">Download for Windows</a> · <a href="https://github.com/alimul-avro/ByteOn">Code</a></p>
+<p><code>C++20</code> · <code>Direct2D</code> · <code>Win32</code> · <a href="https://github.com/alimul-avro/ByteOn/releases/latest"><img src="https://img.shields.io/github/v/release/alimul-avro/ByteOn?label=&amp;color=7b2bcf&amp;style=flat-square" alt="Latest version" /></a></p>
+<p><a href="https://alimul-avro.github.io/projects/byteon/">Take the tour</a> · <a href="https://github.com/alimul-avro/ByteOn/releases/latest">Download for Windows</a> · <a href="https://github.com/alimul-avro/ByteOn">Code</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://alimul-avro.github.io/projects/autopad/"><img src="assets/levels/autopad.webp" width="100%" alt="Level 3-2, AutoPad: take the tour" /></a>
 <p><strong>AutoPad</strong><br />Makes any gamepad act like an Xbox 360 controller, with remapping, stick tuning, vibration and game profiles.</p>
-<p><code>C#</code> · <code>ViGEm</code> · <code>WinForms</code> · <a href="https://github.com/alimul-avro/AutoPad/releases/tag/v1.0.1">v1.0.1</a></p>
-<p><a href="https://alimul-avro.github.io/projects/autopad/">Take the tour</a> · <a href="https://github.com/alimul-avro/AutoPad/releases/download/v1.0.1/AutoPad-v1.0.1-win64-portable.zip">Download for Windows</a> · <a href="https://github.com/alimul-avro/AutoPad">Code</a></p>
+<p><code>C#</code> · <code>ViGEm</code> · <code>WinForms</code> · <a href="https://github.com/alimul-avro/AutoPad/releases/latest"><img src="https://img.shields.io/github/v/release/alimul-avro/AutoPad?label=&amp;color=7b2bcf&amp;style=flat-square" alt="Latest version" /></a></p>
+<p><a href="https://alimul-avro.github.io/projects/autopad/">Take the tour</a> · <a href="https://github.com/alimul-avro/AutoPad/releases/latest">Download for Windows</a> · <a href="https://github.com/alimul-avro/AutoPad">Code</a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://alimul-avro.github.io/projects/byteon-rs/"><img src="assets/levels/byteon-rs.webp" width="100%" alt="Level 3-3, ByteOn-RS: take the tour" /></a>
 <p><strong>ByteOn-RS</strong><br />The ByteOn system monitor rebuilt in Rust, with a power meter, a process manager and a floating strip.</p>
-<p><code>Rust</code> · <code>egui</code> · <code>wgpu</code> · <a href="https://github.com/alimul-avro/ByteOn-RS/releases/tag/v0.3.0">v0.3.0</a></p>
-<p><a href="https://alimul-avro.github.io/projects/byteon-rs/">Take the tour</a> · <a href="https://github.com/alimul-avro/ByteOn-RS/releases/download/v0.3.0/ByteOn-RS-0.3.0-win64-setup.exe">Download for Windows</a> · <a href="https://github.com/alimul-avro/ByteOn-RS">Code</a></p>
+<p><code>Rust</code> · <code>egui</code> · <code>wgpu</code> · <a href="https://github.com/alimul-avro/ByteOn-RS/releases/latest"><img src="https://img.shields.io/github/v/release/alimul-avro/ByteOn-RS?label=&amp;color=7b2bcf&amp;style=flat-square" alt="Latest version" /></a></p>
+<p><a href="https://alimul-avro.github.io/projects/byteon-rs/">Take the tour</a> · <a href="https://github.com/alimul-avro/ByteOn-RS/releases/latest">Download for Windows</a> · <a href="https://github.com/alimul-avro/ByteOn-RS">Code</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://alimul-avro.github.io/projects/byteon-winrust/"><img src="assets/levels/byteon-winrust.webp" width="100%" alt="Level 3-4, ByteOn-WinRust: take the tour" /></a>
 <p><strong>ByteOn-WinRust</strong><br />Eight live hardware readouts for the WinRust taskbar and Dynamic Island, in 29 colour palettes.</p>
-<p><code>Rhai</code> · <code>Rust</code> · <a href="https://github.com/alimul-avro/ByteOn-WinRust/releases/tag/v2.4.2">v2.4.2</a></p>
-<p><a href="https://alimul-avro.github.io/projects/byteon-winrust/">Take the tour</a> · <a href="https://github.com/alimul-avro/ByteOn-WinRust/releases/download/v2.4.2/ByteOn-WinRust-v2.4.2-win-x64.zip">Download for Windows</a> · <a href="https://github.com/alimul-avro/ByteOn-WinRust">Code</a></p>
+<p><code>Rhai</code> · <code>Rust</code> · <a href="https://github.com/alimul-avro/ByteOn-WinRust/releases/latest"><img src="https://img.shields.io/github/v/release/alimul-avro/ByteOn-WinRust?label=&amp;color=7b2bcf&amp;style=flat-square" alt="Latest version" /></a></p>
+<p><a href="https://alimul-avro.github.io/projects/byteon-winrust/">Take the tour</a> · <a href="https://github.com/alimul-avro/ByteOn-WinRust/releases/latest">Download for Windows</a> · <a href="https://github.com/alimul-avro/ByteOn-WinRust">Code</a></p>
 </td>
 </tr>
 <tr>
