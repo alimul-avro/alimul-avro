@@ -1,9 +1,9 @@
 name: Update profile
 
-# Reads the latest releases and projects, then rewrites README.md if anything changed.
+# Every 15 minutes: reads the latest releases and projects, then rewrites README.md if anything changed.
 on:
   schedule:
-    - cron: "41 * * * *"
+    - cron: "4,19,34,49 * * * *"
   workflow_dispatch:
   push:
     branches: [main]

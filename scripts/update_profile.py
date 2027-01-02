@@ -14,6 +14,7 @@ import io
 import json
 import os
 import pathlib
+import re
 import urllib.error
 import urllib.request
 
@@ -60,6 +61,21 @@ def release(repo):
             if asset["name"].lower().endswith(end):
                 files.setdefault("Android" if end == ".apk" else "Windows", asset["browser_download_url"])
     return {"version": found["tag_name"], "date": found["published_at"], "page": found["html_url"], "files": files}
+
+
+def intro(repo):
+    """The first plain sentences of a repository's README, for one without a description."""
+    try:
+        text = fetch(f"https://raw.githubusercontent.com/{OWNER}/{repo}/HEAD/README.md").decode("utf-8", "replace")
+    except urllib.error.HTTPError:
+        return ""
+    for part in re.split(r"\n\s*\n", re.sub(r"```.*?```|<!--.*?-->", "", text, flags=re.S)):
+        part = part.strip()
+        if part and not re.match(r"[#<>|!*+\-\[=]|\d+\.", part):
+            part = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", part)
+            part = " ".join(re.sub(r"[*`]|<[^>]+>", "", part).split())
+            return part if len(part) <= 180 else part[:180].rsplit(" ", 1)[0] + "..."
+    return ""
 
 
 # ---------- Pictures ----------
@@ -199,12 +215,16 @@ def main():
     # Public repositories that the portfolio does not list yet
     known = {r.lower() for r in config.get("featured_repos", [])} | {s["repo"].lower() for s in config["sites"]}
     known |= {(p.get("repo") or "").lower() for p in projects} | {OWNER, f"{OWNER}.github.io"}
-    fresh = [r for r in repos if r["name"].lower() not in known and r["description"] and not (r["fork"] or r["archived"] or r["private"])]
-
-    released = [(p["name"], p["release"]) for p in projects if p["release"]]
-    for repo in fresh:
-        if got := release(repo["name"]):
+    fresh, released = [], [(p["name"], p["release"]) for p in projects if p["release"]]
+    for repo in repos:
+        if repo["name"].lower() in known or repo["fork"] or repo["archived"] or repo["private"]:
+            continue
+        got = release(repo["name"])
+        if got:
             released.append((repo["name"], got))
+        # One without a description appears once it has a release
+        if repo["description"] or got:
+            fresh.append({**repo, "description": repo["description"] or intro(repo["name"]) or "A new project."})
     released.sort(key=lambda one: one[1]["date"], reverse=True)
     latest = ["| Released | Project | Version | Download |", "| --- | --- | --- | --- |"]
     for name, got in released[:5]:
