@@ -39,6 +39,8 @@ def check_readme() -> list[str]:
     if not readme.is_file():
         return ["Missing README.md"]
     text = readme.read_text(encoding="utf-8")
+    if "{{" in text:
+        errors.append("README.md: a template placeholder was not filled in")
 
     # Check relative file paths in src="..." / srcset="..." / href="..."
     for attr, val in re.findall(r'\b(src|srcset|href)="([^"]+)"', text):
